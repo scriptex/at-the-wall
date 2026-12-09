@@ -1135,10 +1135,10 @@ create-pwa@2.7.0:
     sharp "0.31.3"
     yargs "17.6.2"
 
-critical@9.0.0:
-  version "9.0.0"
-  resolved "https://registry.yarnpkg.com/critical/-/critical-9.0.0.tgz#b77e412eb81e29d6a974669384a4538bfe8d60e2"
-  integrity sha512-ufFEAGL6R15M4cabxcISXCyNHyqViTIKf1XOf///2rHPTr+8DmsxkYp0TigJM8VJEraA447I86/qZYLPh1Cwrg==
+critical@9.1.0:
+  version "9.1.0"
+  resolved "https://registry.yarnpkg.com/critical/-/critical-9.1.0.tgz#000bd7671aab736af725fc4b4a58c663d6105c11"
+  integrity sha512-H8ltNYSF8XubqVlgVGjBLFd/5JPrVpwiGG9HK9gl30fZNkgnyFptMdIMGzvtNE8MrMGQxHu0rCH/Si6Ib/6LoA==
   dependencies:
     css-tree "^3.1.0"
     lightningcss "^1.30.0"
@@ -2337,10 +2337,10 @@ html-head-component@1.2.1:
   resolved "https://registry.yarnpkg.com/html-head-component/-/html-head-component-1.2.1.tgz#dfd7e07f1de751c40ffb63aefce86bf0fab427d7"
   integrity sha512-d4bPkHM36cROtl7QyCnM5QADF6uZ5rz6KqcokAlvhupmQEq8PscuZMXhUZg5Orj1qxDwIuDOOR4oqrTUN6dpEA==
 
-html-minifier@5.4.2:
-  version "5.4.2"
-  resolved "https://registry.yarnpkg.com/html-minifier/-/html-minifier-5.4.2.tgz#d37d9045cfb177bc8e596cc2605a1d9df1e7b4be"
-  integrity sha512-diyJDKaQK4F5GoyPvMGzlYkXy7t4xwrWrh1I9e7IgRe0mvnhkDVhMdZcliSAvEqJFcVMaG077LV2bKqj2HtdYA==
+html-minifier@5.5.3:
+  version "5.5.3"
+  resolved "https://registry.yarnpkg.com/html-minifier/-/html-minifier-5.5.3.tgz#77c6cca073d3fe07bd3616901308157b6657bf42"
+  integrity sha512-HCnxcoAiGX7gNEaaZoqoc0uiPPfbv6moWEQxUq1XN5oeiEk4b1+oieMfxEtjPBkaLb/KVjhfxIYDH9b02KY22Q==
   dependencies:
     acorn "^8.19.0"
     commander "^15.1.0"
@@ -3937,10 +3937,10 @@ sass-loader@17.1.1:
   resolved "https://registry.yarnpkg.com/sass-loader/-/sass-loader-17.1.1.tgz#755fb6703c4db02d012706e96b76e9f09ae1deb2"
   integrity sha512-/0DqgO+5tTsXYdbnErt5XzPbRQqD+49brZ8+vKnzOTIRbrgPlPJGghGVFq6xgAjv9pf2TLHvLdrgEYYPEKGtGQ==
 
-sass@1.108.2:
-  version "1.108.2"
-  resolved "https://registry.yarnpkg.com/sass/-/sass-1.108.2.tgz#ff9c74eba53c53cf30b248fd042dda543ed909f7"
-  integrity sha512-kugK8djotnG9HQRPTOf36asKYlxg8rWWsNLYHOgWDIVOiZQqlRfKBgF4XXM6kfw146kIDMvm57B4GIkvDSyTzA==
+sass@1.109.0:
+  version "1.109.0"
+  resolved "https://registry.yarnpkg.com/sass/-/sass-1.109.0.tgz#e071643a0ea6f02124d73354b6e628f66029910d"
+  integrity sha512-tjCm9Z8mutJQqosjpjrupwdUNo47XyH7l4oqvURS/Gyz1WlBeEV+Jo0ZOyhlIZrmFi+2Zz196Sa/bkX8l1lPRw==
   dependencies:
     chokidar "^5.0.0"
     immutable "^5.1.5"
