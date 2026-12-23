@@ -58,7 +58,7 @@
 		"postcss-url": "10.1.4",
 		"postcss-utilities": "0.8.4",
 		"postcss-watch-folder": "2.0.0",
-		"sass": "1.109.0",
+		"sass": "2.3.0",
 		"sass-loader": "17.1.1",
 		"webpack": "5.113.0",
 		"webpack-cli": "7.3.3",
