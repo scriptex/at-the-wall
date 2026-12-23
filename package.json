@@ -49,7 +49,7 @@
 		"cssnano": "10.0.2",
 		"html-minifier": "5.5.3",
 		"mini-css-extract-plugin": "2.10.2",
-		"postcss": "8.5.34",
+		"postcss": "8.5.35",
 		"postcss-easy-import": "4.0.0",
 		"postcss-flexbugs-fixes": "5.0.2",
 		"postcss-loader": "8.2.2",
