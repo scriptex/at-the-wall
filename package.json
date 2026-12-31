@@ -47,7 +47,7 @@
 		"critical": "9.1.0",
 		"css-loader": "7.1.5",
 		"cssnano": "10.2.0",
-		"html-minifier": "5.6.1",
+		"html-minifier": "5.6.4",
 		"mini-css-extract-plugin": "2.10.2",
 		"postcss": "8.5.35",
 		"postcss-easy-import": "4.0.0",
